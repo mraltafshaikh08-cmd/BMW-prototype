@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en" class="is-loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bloom — BMW Individual | An interactive film</title>
+<meta name="description" content="Bloom is a scroll-driven film in three chapters. A BMW 3 Series travels a jacaranda avenue, an M4 Competition meets the sakura, and an M8 Competition waits in the studio. 485 frames. No video.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bloom — BMW Individual">
+<meta property="og:description" content="Three cars. Three landscapes. One idea — that motion can be beautiful. A scroll-driven film in 485 frames.">
+<meta property="og:image" content="assets/poster/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230a0a0b'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23f2ede4' stroke-width='1.2'/%3E%3Cpath d='M32 11v42M11 32h42' stroke='%23f2ede4' stroke-width='1.2'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23bda9dd'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/poster/hero.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/chapters.css">
+<link rel="stylesheet" href="css/sections.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Bloom — BMW Individual",
+  "description": "A scroll-driven film in three chapters, told through 485 still frames.",
+  "genre": "Automotive film",
+  "datePublished": "2026-11-29",
+  "about": ["BMW 3 Series", "BMW M4 Competition", "BMW M8 Competition"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================ LOADER -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__top">
+    <span class="loader__brand">BMW <em>Individual</em></span>
+    <span class="eyebrow">Film N° 04 — 2026</span>
+  </div>
+
+  <div class="loader__center">
+    <p class="eyebrow loader__eyebrow">An interactive film in three chapters</p>
+    <p class="loader__title">Bloom<span>.</span></p>
+    <div class="loader__bar"><span class="loader__bar-fill" id="loaderBar"></span></div>
+    <div class="loader__meta">
+      <span id="loaderStatus">Loading the drive</span>
+      <span><span id="loaderPercent">00</span><span class="loader__pct">%</span></span>
+    </div>
+  </div>
+
+  <div class="loader__bottom">
+    <span class="eyebrow">Jacaranda · Sakura · Studio</span>
+    <span class="eyebrow">485 frames — scroll to begin</span>
+  </div>
+  <div class="loader__grain"></div>
+</div>
+
+<!-- ============================================================ CHROME -->
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor__dot"></span>
+  <span class="cursor__ring"><span class="cursor__label"></span></span>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top" aria-label="Bloom — back to the beginning">
+    <span class="brand__bmw">BMW</span>
+    <span class="brand__divider" aria-hidden="true"></span>
+    <span class="brand__individual">Individual</span>
+  </a>
+
+  <nav class="nav" aria-label="Primary">
+    <a class="nav__link" href="#drive">The Drive</a>
+    <a class="nav__link" href="#hanami">Hanami</a>
+    <a class="nav__link" href="#object">The Object</a>
+    <a class="nav__link" href="#specification">Specification</a>
+    <a class="nav__link" href="#atelier">Atelier</a>
+  </nav>
+
+  <div class="header__actions">
+    <a class="btn btn--small btn--ghost" href="#booking">
+      <span>Book a viewing</span>
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu">
+      <span class="menu-toggle__label">Menu</span>
+      <span class="menu-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu__inner">
+    <p class="eyebrow">Bloom — film N° 04</p>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="#drive"><span>01</span> The Drive</a>
+      <a href="#hanami"><span>02</span> Hanami</a>
+      <a href="#object"><span>03</span> The Object</a>
+      <a href="#specification"><span>04</span> Specification</a>
+      <a href="#atelier"><span>05</span> Atelier</a>
+      <a href="#booking"><span>06</span> Book a viewing</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>Munich · Cape Town · Kyoto</p>
+      <p class="eyebrow">An independent concept film</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ CHAPTER RAIL -->
+<nav class="rail" id="chapterRail" aria-label="Chapter navigation">
+  <a href="#top" data-rail="top" class="is-active"><span class="rail__dot"></span><span class="rail__label">Bloom</span></a>
+  <a href="#drive" data-rail="drive"><span class="rail__dot"></span><span class="rail__label">The Drive</span></a>
+  <a href="#hanami" data-rail="hanami"><span class="rail__dot"></span><span class="rail__label">Hanami</span></a>
+  <a href="#object" data-rail="object"><span class="rail__dot"></span><span class="rail__label">The Object</span></a>
+  <a href="#specification" data-rail="specification"><span class="rail__dot"></span><span class="rail__label">Specification</span></a>
+  <a href="#booking" data-rail="booking"><span class="rail__dot"></span><span class="rail__label">Enquire</span></a>
+</nav>
+
+<main id="main">
+
+<!-- ============================================================ HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <img src="assets/poster/hero.jpg" alt="A white BMW 3 Series on an avenue beneath a canopy of violet jacaranda blossom" width="1280" height="720" fetchpriority="high">
+  </div>
+  <div class="hero__scrim" aria-hidden="true"></div>
+  <canvas class="hero__petals" id="petals" aria-hidden="true"></canvas>
+
+  <div class="hero__inner">
+    <div class="hero__top">
+      <p class="eyebrow">BMW Individual presents</p>
+      <p class="eyebrow hero__coords">26°11′S 28°02′E — Pretoria</p>
+    </div>
+
+    <div class="hero__center">
+      <p class="hero__kicker" data-hero="kicker">A film about motion, memory &amp; the brief beauty of spring</p>
+      <h1 class="hero__title" id="hero-title" data-split-chars>Bloom.</h1>
+    </div>
+
+    <div class="hero__bottom">
+      <p class="hero__sub" data-hero="sub">Three cars. Three landscapes.<br>One idea — that motion can be beautiful.</p>
+
+      <a class="scroll-cue" href="#drive" data-cursor="scroll">
+        <span class="scroll-cue__track"><span class="scroll-cue__dot"></span></span>
+        <span class="scroll-cue__text">Scroll to begin</span>
+      </a>
+
+      <dl class="hero__meta">
+        <div><dt>Chapter</dt><dd>01 — The Drive</dd></div>
+        <div><dt>Season</dt><dd>Jacaranda, October</dd></div>
+        <div><dt>Format</dt><dd>485 frames, no video</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <p class="hero__vertical" aria-hidden="true">Jacaranda · Sakura · Studio</p>
+</section>
+
+<!-- ============================================================ MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Precision</span><i>✳</i><span class="is-italic">Beauty</span><i>✳</i><span>Motion</span><i>✳</i><span class="is-italic">Bloom</span><i>✳</i>
+    <span>Precision</span><i>✳</i><span class="is-italic">Beauty</span><i>✳</i><span>Motion</span><i>✳</i><span class="is-italic">Bloom</span><i>✳</i>
+    <span>Precision</span><i>✳</i><span class="is-italic">Beauty</span><i>✳</i><span>Motion</span><i>✳</i><span class="is-italic">Bloom</span><i>✳</i>
+  </div>
+</div>
+
+<!-- ============================================================ PROLOGUE -->
+<section class="intro" id="film" aria-labelledby="intro-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Prologue — On beauty</p>
+      <p class="eyebrow section-head__meta" data-reveal>01 / 06</p>
+    </div>
+
+    <h2 class="intro__headline" id="intro-title">
+      <span class="line"><span class="line__in">Some things are</span></span>
+      <span class="line"><span class="line__in">engineered. The rarest</span></span>
+      <span class="line"><span class="line__in">are <em>grown.</em></span></span>
+    </h2>
+
+    <div class="intro__grid">
+      <div class="intro__copy" data-reveal>
+        <p>For three weeks each October, the jacarandas of Pretoria turn an ordinary commute into a procession. In Kyoto, the same idea arrives in pink. We followed both — then we went inside, where the light is controlled and the object is still.</p>
+        <p><em>Bloom</em> is a film about the moment a machine stops being a machine and becomes a feeling. It is told in three chapters, 485 frames and one continuous scroll. There is no play button. You are the play button.</p>
+        <a class="link-arrow" href="#drive">Enter the film
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </a>
+      </div>
+
+      <aside class="intro__aside" data-reveal>
+        <div class="intro__stat"><span class="intro__stat-num">03</span><span class="intro__stat-label">Chapters</span></div>
+        <div class="intro__stat"><span class="intro__stat-num">485</span><span class="intro__stat-label">Still frames</span></div>
+        <div class="intro__stat"><span class="intro__stat-num">01</span><span class="intro__stat-label">Spring</span></div>
+        <p class="intro__note">Shot on location in Gauteng and Kyoto, and in the M Studio, Munich. Graded for the screen you are holding.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CHAPTER 01 -->
+<section class="chapter chapter--drive" id="drive" aria-labelledby="drive-title">
+  <div class="chapter__stage" data-stage>
+    <canvas class="chapter__canvas" id="driveCanvas" role="img" aria-label="Film sequence. A white BMW 3 Series drives along a jacaranda-lined avenue at dawn, continues through a sunset landscape, arrives at a glass BMW dealership at dusk and rolls into the illuminated showroom."></canvas>
+    <div class="chapter__scrim" aria-hidden="true"></div>
+    <div class="chapter__vignette" aria-hidden="true"></div>
+
+    <div class="chapter__top">
+      <p class="eyebrow eyebrow--light">Chapter 01 — The Drive</p>
+      <p class="eyebrow eyebrow--light chapter__loc">Pretoria, Gauteng · 26°11′S 28°02′E</p>
+    </div>
+
+    <h2 class="sr-only" id="drive-title">The Drive — a jacaranda avenue, a sunset road and an arrival</h2>
+
+    <div class="drive-captions" data-captions>
+      <article class="caption" data-cap>
+        <p class="caption__index">01 / The avenue</p>
+        <h3 class="caption__title">A road lined<br>in <em>violet.</em></h3>
+        <p class="caption__copy">For three weeks each spring, the jacarandas of Pretoria hold their breath. We brought a 3 Series to meet them at first light.</p>
+      </article>
+
+      <article class="caption caption--right" data-cap>
+        <p class="caption__index">02 / The light</p>
+        <h3 class="caption__title">Every surface<br>becomes a <em>mirror.</em></h3>
+        <p class="caption__copy">Petals on the bonnet. Violet in the paint. At 06:14 the road is less a route than a corridor of colour.</p>
+      </article>
+
+      <article class="caption" data-cap>
+        <p class="caption__index">03 / The city</p>
+        <h3 class="caption__title">Then the city<br><em>arrives.</em></h3>
+        <p class="caption__copy">The avenue gives way to glass, to forecourts, to the quiet choreography of a dealership at dusk.</p>
+      </article>
+
+      <article class="caption caption--center" data-cap>
+        <p class="caption__index">04 / The stillness</p>
+        <h3 class="caption__title">The film ends where<br><em>ownership begins.</em></h3>
+        <p class="caption__copy">Doors open. Engines settle. What remains is the shape of the morning — and the car that carried it.</p>
+      </article>
+    </div>
+
+    <div class="chapter__bottom">
+      <div class="chapter__rail">
+        <span class="chapter__rail-label">Journey</span>
+        <span class="chapter__rail-track"><span class="chapter__rail-fill" data-drive-fill></span></span>
+        <span class="chapter__rail-value"><span data-drive-percent>00</span>%</span>
+      </div>
+      <p class="chapter__hint">Scroll to travel</p>
+      <p class="chapter__frames"><span data-drive-frame>001</span> / 238</p>
+    </div>
+
+    <p class="seq-status" data-drive-status>Loading sequence</p>
+  </div>
+</section>
+
+<!-- ============================================================ COLLECTION -->
+<section class="collection" aria-labelledby="collection-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>The collection — Three studies</p>
+      <p class="eyebrow section-head__meta" data-reveal>02 / 06</p>
+    </div>
+
+    <div class="collection__head">
+      <h2 class="display display--md" id="collection-title" data-reveal>Three ways to move<br>through the <em>world.</em></h2>
+      <p class="collection__lede" data-reveal>Each car in the film began as a different answer to the same question: how should speed feel? The answer changes with the landscape.</p>
+    </div>
+
+    <div class="cards">
+      <a class="card" href="#drive" data-reveal>
+        <div class="card__media">
+          <img src="assets/drive/ezgif-frame-080.jpg" alt="BMW 3 Series on a sunset road beneath blossom trees" width="1280" height="720" loading="lazy">
+          <span class="card__index">01</span>
+          <span class="card__tag">Everyday</span>
+        </div>
+        <div class="card__body">
+          <div>
+            <h3 class="card__name">3 Series Sedan</h3>
+            <p class="card__line">The everyday, elevated.</p>
+          </div>
+          <svg class="icon card__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </div>
+        <div class="card__spec"><span>190 kW</span><span>400 Nm</span><span>5.8 s</span><span>from €52,900</span></div>
+      </a>
+
+      <a class="card" href="#hanami" data-reveal>
+        <div class="card__media">
+          <img src="assets/bloom/ezgif-frame-100.jpg" alt="BMW M4 Competition surrounded by cherry blossom" width="848" height="478" loading="lazy">
+          <span class="card__index">02</span>
+          <span class="card__tag">Seasonal</span>
+        </div>
+        <div class="card__body">
+          <div>
+            <h3 class="card__name">M4 Competition</h3>
+            <p class="card__line">Built for the brief season.</p>
+          </div>
+          <svg class="icon card__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </div>
+        <div class="card__spec"><span>375 kW</span><span>550 Nm</span><span>3.5 s</span><span>from €98,400</span></div>
+      </a>
+
+      <a class="card" href="#object" data-reveal>
+        <div class="card__media">
+          <img src="assets/poster/studio-front.jpg" alt="BMW M8 Competition in a bright studio" width="1280" height="720" loading="lazy">
+          <span class="card__index">03</span>
+          <span class="card__tag">Grand tourer</span>
+        </div>
+        <div class="card__body">
+          <div>
+            <h3 class="card__name">M8 Competition</h3>
+            <p class="card__line">The grand gesture.</p>
+          </div>
+          <svg class="icon card__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </div>
+        <div class="card__spec"><span>460 kW</span><span>750 Nm</span><span>3.2 s</span><span>from €165,000</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ QUOTE BAND -->
+<section class="quote" aria-labelledby="quote-title">
+  <div class="quote__bg" aria-hidden="true">
+    <img src="assets/bloom/ezgif-frame-001.jpg" alt="" width="848" height="478" loading="lazy">
+  </div>
+  <div class="quote__scrim" aria-hidden="true"></div>
+  <div class="container quote__inner">
+    <div class="quote__head">
+      <p class="eyebrow eyebrow--light" data-reveal>M4 Competition Coupé — with M xDrive</p>
+      <h2 class="quote__title" id="quote-title" data-reveal>Beauty at<br><em>7,200 rpm.</em></h2>
+      <p class="quote__copy" data-reveal>A twin-turbocharged inline-six, a carbon roof, and a chassis that treats a mountain road like a conversation. The M4 is not subtle. It was never meant to be.</p>
+    </div>
+
+    <div class="stats" data-reveal>
+      <div class="stat">
+        <span class="stat__value"><span data-count="375">375</span><span class="stat__unit">kW</span></span>
+        <span class="stat__label">Power</span>
+        <span class="stat__note">5,800 – 7,000 rpm</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value"><span data-count="550">550</span><span class="stat__unit">Nm</span></span>
+        <span class="stat__label">Torque</span>
+        <span class="stat__note">1,800 – 5,500 rpm</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value"><span data-count="3.5" data-decimals="1">3.5</span><span class="stat__unit">s</span></span>
+        <span class="stat__label">0 – 100 km/h</span>
+        <span class="stat__note">With M xDrive</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value"><span data-count="250">250</span><span class="stat__unit">km/h</span></span>
+        <span class="stat__label">Top speed</span>
+        <span class="stat__note">290 with M Driver's Package</span>
+      </div>
+    </div>
+    <p class="quote__fine" data-reveal>Manufacturer's figures. Actual performance depends on specification, load and conditions.</p>
+  </div>
+</section>
+
+<!-- ============================================================ CHAPTER 02 -->
+<section class="hanami" id="hanami" aria-labelledby="hanami-title">
+  <div class="hanami__sticky" data-hanami-stage>
+    <canvas class="hanami__canvas" id="bloomCanvas" role="img" aria-label="Film sequence. A white BMW M4 Competition sits beneath a canopy of cherry blossom, then drives slowly through falling petals as the camera moves closer to the grille and the BMW roundel."></canvas>
+    <div class="hanami__scrim" aria-hidden="true"></div>
+
+    <div class="hanami__top">
+      <p class="eyebrow eyebrow--light">Chapter 02 — Hanami</p>
+      <p class="eyebrow eyebrow--light chapter__loc">Kyoto, Japan · 35°00′N 135°46′E</p>
+    </div>
+
+    <h2 class="sr-only" id="hanami-title">Hanami — the M4 Competition beneath the cherry blossom</h2>
+    <p class="hanami__kanji" aria-hidden="true">花見</p>
+
+    <div class="hanami__overlays" data-bloom-blocks>
+      <article class="hblock hblock--one" data-bblock>
+        <p class="caption__index">01 / The season</p>
+        <h3 class="hblock__title">Two weeks<br>of pink. Then<br><em>nothing.</em></h3>
+        <p class="hblock__copy"><em>Hanami</em> is the Japanese word for flower viewing — and for the understanding that beauty is borrowed, not owned.</p>
+      </article>
+
+      <article class="hblock hblock--two" data-bblock>
+        <p class="caption__index">02 / The car</p>
+        <h3 class="hblock__title">The M4<br><em>Competition.</em></h3>
+        <p class="hblock__copy">375 kW. 550 Nm. A carbon roof against a sky of petals. Restraint is not the point.</p>
+        <div class="hblock__chips" aria-label="Colour references">
+          <span class="chip" style="--c:#e9a9bc">Sakura</span>
+          <span class="chip" style="--c:#f6d5de">Petal</span>
+          <span class="chip" style="--c:#3a2a2e">Bark</span>
+          <span class="chip" style="--c:#d8d8d6">Chrome</span>
+        </div>
+      </article>
+
+      <article class="hblock hblock--three" data-bblock>
+        <p class="caption__index">03 / The lesson</p>
+        <h3 class="hblock__title">Every petal<br>is a <em>deadline.</em></h3>
+        <p class="hblock__copy">The trees bloom for a fortnight. The car is built to make the most of every second of it.</p>
+      </article>
+    </div>
+
+    <div class="hanami__model" data-bloom-model>
+      <div>
+        <p class="eyebrow eyebrow--light">Featured model</p>
+        <p class="hanami__model-name">M4 Competition Coupé</p>
+      </div>
+      <div class="hanami__model-spec">
+        <span>375 kW</span><span>3.5 s</span><span>from €98,400</span>
+      </div>
+      <a class="btn btn--light" href="#specification">Explore the M4
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+
+    <div class="hanami__bottom">
+      <div class="chapter__rail">
+        <span class="chapter__rail-label">Bloom</span>
+        <span class="chapter__rail-track"><span class="chapter__rail-fill" data-bloom-fill></span></span>
+        <span class="chapter__rail-value"><span data-bloom-percent>00</span>%</span>
+      </div>
+      <p class="chapter__hint">Keep scrolling</p>
+      <p class="chapter__frames"><span data-bloom-frame>001</span> / 207</p>
+    </div>
+
+    <p class="seq-status" data-bloom-status>Preparing sequence</p>
+  </div>
+</section>
+
+<!-- ============================================================ CHAPTER 03 -->
+<section class="chapter chapter--object" id="object" aria-labelledby="object-title">
+  <div class="chapter__stage object__stage" data-stage>
+    <canvas class="chapter__canvas" id="objectCanvas" role="img" aria-label="Studio film sequence. The camera moves around a BMW M8 Competition Coupé from a three-quarter view to a side profile, then closes in on the kidney grille, the headlight and finally a single petal resting on the bonnet."></canvas>
+    <div class="object__scrim" aria-hidden="true"></div>
+
+    <div class="chapter__top">
+      <p class="eyebrow eyebrow--light">Chapter 03 — The Object</p>
+      <p class="eyebrow eyebrow--light chapter__loc">M Studio, Munich · 48°08′N 11°34′E</p>
+    </div>
+
+    <div class="object__layout">
+      <div class="object__copy">
+        <h2 class="object__title" id="object-title">The <em>Object.</em></h2>
+        <p class="object__model">M8 Competition Coupé</p>
+        <p class="object__intro">Strip away the landscape and what remains? A body drawn by wind, a roof of carbon, and 4.4 litres of twin-turbocharged V8. Scroll to walk around it.</p>
+
+        <div class="object__notes" data-object-notes>
+          <article class="note is-active" data-note>
+            <span class="note__num">01</span>
+            <div>
+              <h3 class="note__title">Carbon-fibre roof</h3>
+              <p class="note__copy">A single sheet, baked under pressure. Six kilograms lighter than steel, and the reason the centre of gravity sits where it does.</p>
+            </div>
+          </article>
+          <article class="note" data-note>
+            <span class="note__num">02</span>
+            <div>
+              <h3 class="note__title">M Carbon ceramic brakes</h3>
+              <p class="note__copy">Six-piston callipers. 400 mm discs. Fade-resistant to 1,000 °C, and visible through the spokes like a signature.</p>
+            </div>
+          </article>
+          <article class="note" data-note>
+            <span class="note__num">03</span>
+            <div>
+              <h3 class="note__title">Laserlight</h3>
+              <p class="note__copy">A beam that reaches 650 metres, shaped by a blue signature. The road is not lit. It is edited.</p>
+            </div>
+          </article>
+          <article class="note" data-note>
+            <span class="note__num">04</span>
+            <div>
+              <h3 class="note__title">M TwinPower Turbo V8</h3>
+              <p class="note__copy">460 kW. 750 Nm from 1,800 rpm. The quiet kind of violence — and the reason the horizon keeps arriving early.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="object__controls">
+        <div class="angles" role="group" aria-label="Jump to a camera angle">
+          <button type="button" data-angle="0.02" aria-pressed="true"><span>01</span>Three-quarter</button>
+          <button type="button" data-angle="0.26" aria-pressed="false"><span>02</span>Profile</button>
+          <button type="button" data-angle="0.58" aria-pressed="false"><span>03</span>Front</button>
+          <button type="button" data-angle="0.92" aria-pressed="false"><span>04</span>Detail</button>
+        </div>
+
+        <div class="paint" data-paint>
+          <p class="eyebrow eyebrow--light">Individual paint</p>
+          <div class="paint__swatches" role="group" aria-label="Paint sample">
+            <button type="button" class="paint__swatch is-active" data-paint-name="Frozen Brilliant White" data-paint-hex="#EDEDE8" data-paint-finish="Frozen matte" style="--swatch:#EDEDE8" aria-pressed="true" aria-label="Frozen Brilliant White, frozen matte"></button>
+            <button type="button" class="paint__swatch" data-paint-name="Marina Bay Blue" data-paint-hex="#1F4E9C" data-paint-finish="Metallic" style="--swatch:#1F4E9C" aria-pressed="false" aria-label="Marina Bay Blue, metallic"></button>
+            <button type="button" class="paint__swatch" data-paint-name="Dravit Grey" data-paint-hex="#6A6A68" data-paint-finish="Metallic" style="--swatch:#6A6A68" aria-pressed="false" aria-label="Dravit Grey, metallic"></button>
+            <button type="button" class="paint__swatch" data-paint-name="Sao Paulo Yellow" data-paint-hex="#E4C63C" data-paint-finish="Solid" style="--swatch:#E4C63C" aria-pressed="false" aria-label="Sao Paulo Yellow, solid"></button>
+          </div>
+          <p class="paint__name" data-paint-name>Frozen Brilliant White</p>
+          <p class="paint__meta"><span data-paint-hex>#EDEDE8</span> · <span data-paint-finish>Frozen matte</span></p>
+          <p class="paint__note">Samples shown as reference. Your commission is hand-finished in Munich.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chapter__bottom">
+      <div class="chapter__rail">
+        <span class="chapter__rail-label">Orbit</span>
+        <span class="chapter__rail-track"><span class="chapter__rail-fill" data-object-fill></span></span>
+        <span class="chapter__rail-value"><span data-object-percent>00</span>%</span>
+      </div>
+      <p class="chapter__hint">Scroll to orbit · Use the angle rail to jump</p>
+      <p class="chapter__frames"><span data-object-frame>001</span> / 40</p>
+    </div>
+
+    <p class="seq-status" data-object-status>Preparing studio</p>
+  </div>
+</section>
+
+<!-- ============================================================ SPECIFICATION -->
+<section class="specs" id="specification" aria-labelledby="specs-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Specification — The collection</p>
+      <p class="eyebrow section-head__meta" data-reveal>03 / 06</p>
+    </div>
+
+    <div class="specs__head">
+      <h2 class="display display--md" id="specs-title" data-reveal>Numbers,<br><em>quietly.</em></h2>
+      <div class="specs__lede" data-reveal>
+        <p>Three models, one philosophy: power should feel inevitable, not loud. The figures below are the ones we keep returning to.</p>
+        <button class="link-arrow" type="button" data-print>
+          Print specification
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6V2h8v4M4 12H2V6h12v6h-2M4 10h8v4H4z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="spec-table-wrap" data-reveal>
+      <div class="spec-table" role="table" aria-label="Comparison of the 3 Series, M4 Competition and M8 Competition">
+        <div class="spec-row spec-row--head" role="row">
+          <div role="columnheader">Model</div>
+          <div role="columnheader"><span>01</span>3 Series 330i</div>
+          <div role="columnheader"><span>02</span>M4 Competition</div>
+          <div role="columnheader"><span>03</span>M8 Competition</div>
+        </div>
+        <div class="spec-row" role="row"><div role="rowheader">Engine</div><div role="cell">2.0 l TwinPower Turbo I4</div><div role="cell">3.0 l M TwinPower Turbo I6</div><div role="cell">4.4 l M TwinPower Turbo V8</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">Power</div><div role="cell">190 kW / 258 hp</div><div role="cell">375 kW / 510 hp</div><div role="cell">460 kW / 625 hp</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">Torque</div><div role="cell">400 Nm</div><div role="cell">550 Nm</div><div role="cell">750 Nm</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">0 – 100 km/h</div><div role="cell">5.8 s</div><div role="cell">3.5 s</div><div role="cell">3.2 s</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">Top speed</div><div role="cell">250 km/h</div><div role="cell">250 km/h*</div><div role="cell">250 km/h*</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">Drive</div><div role="cell">Rear-wheel drive</div><div role="cell">M xDrive</div><div role="cell">M xDrive</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">Weight (EU)</div><div role="cell">1,610 kg</div><div role="cell">1,725 kg</div><div role="cell">1,885 kg</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">L / W / H</div><div role="cell">4,709 / 1,827 / 1,435 mm</div><div role="cell">4,794 / 1,887 / 1,393 mm</div><div role="cell">4,867 / 1,907 / 1,362 mm</div></div>
+        <div class="spec-row" role="row"><div role="rowheader">Wheelbase</div><div role="cell">2,851 mm</div><div role="cell">2,857 mm</div><div role="cell">2,822 mm</div></div>
+      </div>
+      <p class="spec-table__note">*Electronically limited. 290 km/h (M4) and 305 km/h (M8) with the M Driver's Package. Figures according to EU regulation; specification may vary by market.</p>
+    </div>
+
+    <div class="chart" data-reveal>
+      <div class="chart__head">
+        <div>
+          <p class="eyebrow">M8 Competition — output</p>
+          <h3 class="chart__title">Power &amp; torque, <em>drawn.</em></h3>
+        </div>
+        <div class="chart__legend">
+          <span><i class="legend-swatch legend-swatch--power"></i>Power · kW</span>
+          <span><i class="legend-swatch legend-swatch--torque"></i>Torque · Nm</span>
+        </div>
+      </div>
+
+      <svg class="chart__svg" viewBox="0 0 760 300" role="img" aria-label="Illustrative chart: the M8 Competition produces 460 kilowatts at 6,000 rpm and 750 newton metres of torque from 1,800 to 5,800 rpm.">
+        <defs>
+          <linearGradient id="powerFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8e7bb5" stop-opacity=".28"/>
+            <stop offset="1" stop-color="#8e7bb5" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="powerStroke" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#bda9dd"/>
+            <stop offset="1" stop-color="#e9a9bc"/>
+          </linearGradient>
+        </defs>
+
+        <g class="chart__grid" aria-hidden="true">
+          <line x1="48" y1="44" x2="736" y2="44"/>
+          <line x1="48" y1="99" x2="736" y2="99"/>
+          <line x1="48" y1="154" x2="736" y2="154"/>
+          <line x1="48" y1="209" x2="736" y2="209"/>
+          <line x1="48" y1="264" x2="736" y2="264"/>
+          <line x1="48" y1="44" x2="48" y2="264"/>
+          <line x1="736" y1="44" x2="736" y2="264"/>
+        </g>
+
+        <g class="chart__labels" aria-hidden="true">
+          <text x="40" y="47" text-anchor="end">500</text>
+          <text x="40" y="102" text-anchor="end">375</text>
+          <text x="40" y="157" text-anchor="end">250</text>
+          <text x="40" y="212" text-anchor="end">125</text>
+          <text x="40" y="267" text-anchor="end">0</text>
+          <text x="44" y="30">kW</text>
+          <text x="740" y="30" text-anchor="end">Nm</text>
+          <text x="48" y="286">1k</text>
+          <text x="163" y="286">2k</text>
+          <text x="277" y="286">3k</text>
+          <text x="392" y="286">4k</text>
+          <text x="507" y="286">5k</text>
+          <text x="621" y="286">6k</text>
+          <text x="736" y="286" text-anchor="end">7k</text>
+          <text x="392" y="298" text-anchor="middle">engine speed · rpm</text>
+        </g>
+
+        <path class="chart__area" d="M48,211.2 C120,180 200,140 277.3,118.8 C340,100 392,92.4 506.7,74.8 C560,68 590,63 621.3,61.6 C660,62 700,68 736,74.8 L736,264 L48,264 Z" fill="url(#powerFill)"/>
+        <path class="chart__line chart__line--torque" d="M48,154 C80,120 110,80 139.7,57.75 L598.4,57.75 C630,62 660,80 736,99"/>
+        <path class="chart__line chart__line--power" d="M48,211.2 C120,180 200,140 277.3,118.8 C340,100 392,92.4 506.7,74.8 C560,68 590,63 621.3,61.6 C660,62 700,68 736,74.8"/>
+        <g class="chart__points" aria-hidden="true">
+          <circle cx="621.3" cy="61.6" r="4"/>
+          <circle cx="139.7" cy="57.75" r="4"/>
+          <circle cx="598.4" cy="57.75" r="4"/>
+        </g>
+      </svg>
+
+      <div class="chart__notes">
+        <p><span>460 kW</span> at 6,000 rpm</p>
+        <p><span>750 Nm</span> from 1,800 – 5,800 rpm</p>
+        <p class="chart__fine">Illustrative curves based on published peak figures.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ GALLERY -->
+<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow eyebrow--light" data-reveal>Fragments — From the film</p>
+      <p class="eyebrow eyebrow--light section-head__meta" data-reveal>04 / 06</p>
+    </div>
+    <div class="gallery__head">
+      <h2 class="display display--md" id="gallery-title" data-reveal>Details that outlast<br>the <em>season.</em></h2>
+      <p class="gallery__lede" data-reveal>Six frames that did not make the final cut, kept because they explain the film better than the film does. Drag, swipe or use the arrows.</p>
+    </div>
+  </div>
+
+  <div class="gallery__viewport">
+    <div class="gallery__track" id="galleryTrack" tabindex="0" role="region" aria-label="Film stills. Scroll horizontally to explore.">
+      <figure class="shot">
+        <div class="shot__media"><img src="assets/bloom/ezgif-frame-207.jpg" alt="Close-up of the BMW roundel surrounded by cherry blossom" width="848" height="478" loading="lazy"></div>
+        <figcaption><span>01</span><div><strong>The roundel, after the petals.</strong><em>Kyoto, 07:41</em></div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot__media"><img src="assets/drive/ezgif-frame-180.jpg" alt="Rear view of a BMW entering an illuminated glass showroom" width="1280" height="720" loading="lazy"></div>
+        <figcaption><span>02</span><div><strong>Arrival, 19:42.</strong><em>Pretoria, dusk</em></div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot__media"><img src="assets/studio/ezgif-frame-030.jpg" alt="Studio close-up of the BMW M8 kidney grille and headlight" width="1280" height="720" loading="lazy"></div>
+        <figcaption><span>03</span><div><strong>The grille, in studio light.</strong><em>Munich, M Studio</em></div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot__media"><img src="assets/drive/ezgif-frame-120.jpg" alt="Rear of a BMW at a dealership forecourt at night" width="1280" height="720" loading="lazy"></div>
+        <figcaption><span>04</span><div><strong>The forecourt, after dusk.</strong><em>Gauteng, 19:06</em></div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot__media"><img src="assets/bloom/ezgif-frame-060.jpg" alt="BMW M4 Competition driving through falling cherry blossom" width="848" height="478" loading="lazy"></div>
+        <figcaption><span>05</span><div><strong>Hanami, 07:20.</strong><em>Kyoto, first light</em></div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="shot__media"><img src="assets/drive/ezgif-frame-080.jpg" alt="BMW 3 Series on a road beneath flowering trees at sunset" width="1280" height="720" loading="lazy"></div>
+        <figcaption><span>06</span><div><strong>The long way home.</strong><em>Gauteng, 18:12</em></div></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="container gallery__foot">
+    <div class="gallery__progress" aria-hidden="true"><span id="galleryProgress"></span></div>
+    <div class="gallery__controls">
+      <p class="eyebrow"><span id="galleryIndex">01</span> / 06</p>
+      <div class="gallery__buttons">
+        <button type="button" id="galleryPrev" aria-label="Previous frame" disabled>
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 4 3 8l4 4"/></svg>
+        </button>
+        <button type="button" id="galleryNext" aria-label="Next frame">
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ ATELIER -->
+<section class="atelier" id="atelier" aria-labelledby="atelier-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Atelier — BMW Individual</p>
+      <p class="eyebrow section-head__meta" data-reveal>05 / 06</p>
+    </div>
+
+    <div class="atelier__head">
+      <h2 class="display display--md" id="atelier-title" data-reveal>Made once.<br>For <em>you.</em></h2>
+      <p class="atelier__lede" data-reveal>Beyond the catalogue, BMW Individual Manufaktur exists for the details that cannot be standardised: a paint mixed to your reference, a leather chosen by hand, a signature stitched into the headrest.</p>
+    </div>
+
+    <div class="atelier__grid">
+      <div class="paint-studio" data-reveal>
+        <div class="paint-studio__disc" data-paint-disc>
+          <span class="paint-studio__ring" aria-hidden="true"></span>
+          <span class="paint-studio__shine" aria-hidden="true"></span>
+          <span class="paint-studio__code" data-paint-code>#EDEDE8</span>
+        </div>
+        <div class="paint-studio__info">
+          <p class="eyebrow">Selected finish</p>
+          <p class="paint-studio__name" data-paint-name>Frozen Brilliant White</p>
+          <p class="paint-studio__desc" data-paint-desc>A cool, chalk-white matte that holds the shape of the car like paper holds a shadow. Developed for the M8 Competition.</p>
+          <div class="paint-studio__swatches" role="group" aria-label="Choose a paint finish">
+            <button type="button" class="swatch is-active" data-paint-name="Frozen Brilliant White" data-paint-hex="#EDEDE8" data-paint-code="#EDEDE8" data-paint-desc="A cool, chalk-white matte that holds the shape of the car like paper holds a shadow. Developed for the M8 Competition." style="--swatch:#EDEDE8" aria-pressed="true" aria-label="Frozen Brilliant White"></button>
+            <button type="button" class="swatch" data-paint-name="Marina Bay Blue" data-paint-hex="#1F4E9C" data-paint-code="#1F4E9C" data-paint-desc="A deep metallic blue borrowed from the hour after sunset. Six layers, hand-polished between each." style="--swatch:#1F4E9C" aria-pressed="false" aria-label="Marina Bay Blue"></button>
+            <button type="button" class="swatch" data-paint-name="Sao Paulo Yellow" data-paint-hex="#E4C63C" data-paint-code="#E4C63C" data-paint-desc="The colour of the M4 that set the lap record. Unapologetic, and best seen in motion." style="--swatch:#E4C63C" aria-pressed="false" aria-label="Sao Paulo Yellow"></button>
+            <button type="button" class="swatch" data-paint-name="Isle of Man Green" data-paint-hex="#1C3B2E" data-paint-code="#1C3B2E" data-paint-desc="A metallic green that shifts from forest to black as the light moves. A quiet nod to the Nürburgring." style="--swatch:#1C3B2E" aria-pressed="false" aria-label="Isle of Man Green"></button>
+            <button type="button" class="swatch" data-paint-name="Dravit Grey" data-paint-hex="#6A6A68" data-paint-code="#6A6A68" data-paint-desc="Grey with a bronze undertone. Understated until the sun finds it." style="--swatch:#6A6A68" aria-pressed="false" aria-label="Dravit Grey"></button>
+            <button type="button" class="swatch" data-paint-name="Tanzanite Blue" data-paint-hex="#1B2A4A" data-paint-code="#1B2A4A" data-paint-desc="Midnight blue with a violet edge. The colour of the drive home." style="--swatch:#1B2A4A" aria-pressed="false" aria-label="Tanzanite Blue"></button>
+          </div>
+          <p class="paint-studio__note">Colours are indicative. Physical samples are presented at your atelier consultation.</p>
+        </div>
+      </div>
+
+      <figure class="atelier__figure" data-reveal>
+        <div class="atelier__media">
+          <img src="assets/studio/ezgif-frame-038.jpg" alt="A single cherry blossom petal resting on the bonnet of a BMW M8" width="1280" height="720" loading="lazy">
+        </div>
+        <figcaption>
+          <span class="eyebrow">Fig. 04 — A petal on Frozen Brilliant White</span>
+          <p>“The last thing we do is look at the car in daylight. If the paint and the light disagree, we start again.”</p>
+          <span class="eyebrow">— Notes from the atelier</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="atelier__services">
+      <article class="service" data-reveal>
+        <span class="service__num">01</span>
+        <h3>Paintwork</h3>
+        <p>More than 200 finishes, including Frozen matte and pearlescent effects. Mixed by hand, applied in Munich.</p>
+      </article>
+      <article class="service" data-reveal>
+        <span class="service__num">02</span>
+        <h3>Leather</h3>
+        <p>Merino full-grain hides, selected and stitched in Landshut. Colour-matched to your paint, or deliberately not.</p>
+      </article>
+      <article class="service" data-reveal>
+        <span class="service__num">03</span>
+        <h3>Signature</h3>
+        <p>Illuminated door sills, monograms, and one-off trim inlays. The details nobody else will have.</p>
+      </article>
+    </div>
+
+    <a class="btn btn--dark atelier__cta" href="#booking" data-reveal>
+      <span>Book an atelier consultation</span>
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ============================================================ HERITAGE -->
+<section class="heritage" aria-labelledby="heritage-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow eyebrow--light" data-reveal>Heritage — A short history of M</p>
+      <p class="eyebrow eyebrow--light section-head__meta" data-reveal>06 / 06</p>
+    </div>
+
+    <div class="heritage__head">
+      <h2 class="display display--md" id="heritage-title" data-reveal>Five decades of making<br>the ordinary <em>extraordinary.</em></h2>
+      <p class="heritage__lede" data-reveal>Bloom is the newest chapter. These are the ones that made it possible.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline__line" aria-hidden="true"><span data-timeline-line></span></div>
+      <article class="milestone" data-reveal>
+        <span class="milestone__year">1972</span>
+        <span class="milestone__dot" aria-hidden="true"></span>
+        <h3>Motorsport becomes a division.</h3>
+        <p>BMW Motorsport GmbH is founded with 35 employees. The brief is simple: build the fastest BMWs, then prove it on Sunday.</p>
+      </article>
+      <article class="milestone" data-reveal>
+        <span class="milestone__year">1986</span>
+        <span class="milestone__dot" aria-hidden="true"></span>
+        <h3>The first M3.</h3>
+        <p>A homologation special with box arches and a high-revving four. It won on Sunday and commuted on Monday.</p>
+      </article>
+      <article class="milestone" data-reveal>
+        <span class="milestone__year">2018</span>
+        <span class="milestone__dot" aria-hidden="true"></span>
+        <h3>The M8 returns.</h3>
+        <p>After two decades away, the grand tourer rejoins the M line — V8, all-wheel drive, and a body drawn in the wind tunnel.</p>
+      </article>
+      <article class="milestone" data-reveal>
+        <span class="milestone__year">2026</span>
+        <span class="milestone__dot" aria-hidden="true"></span>
+        <h3>Bloom.</h3>
+        <p>Three cars, three landscapes, 485 frames. A film about the season when everything, briefly, is perfect.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ BOOKING -->
+<section class="booking" id="booking" aria-labelledby="booking-title">
+  <div class="booking__bg" aria-hidden="true">
+    <img src="assets/poster/showroom.jpg" alt="" width="1280" height="720" loading="lazy">
+  </div>
+  <div class="booking__scrim" aria-hidden="true"></div>
+
+  <div class="container booking__inner">
+    <div class="booking__copy">
+      <p class="eyebrow eyebrow--light" data-reveal>Enquiry — Private viewing</p>
+      <h2 class="booking__title" id="booking-title" data-reveal>Begin your<br><em>commission.</em></h2>
+      <p class="booking__lede" data-reveal>Tell us which car has your attention and where you would like to meet it. A specialist will reply within two working days.</p>
+
+      <div class="booking__places" data-reveal>
+        <div><span class="eyebrow">Munich</span><p>BMW Welt, Am Olympiapark</p></div>
+        <div><span class="eyebrow">Cape Town</span><p>V&amp;A Waterfront, Dock Road</p></div>
+        <div><span class="eyebrow">Kyoto</span><p>Gion, Higashiyama</p></div>
+      </div>
+
+      <p class="booking__direct" data-reveal>
+        <span class="eyebrow">Direct</span>
+        <a href="mailto:atelier@bloom.example">atelier@bloom.example</a>
+      </p>
+    </div>
+
+    <div class="booking__card" data-reveal>
+      <form class="form" id="bookingForm" novalidate>
+        <div class="form__row">
+          <div class="field">
+            <label for="name">Full name <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alexandra Meyer">
+            <p class="field__error" id="nameError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <p class="field__error" id="emailError" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="field">
+            <label for="model">Model of interest</label>
+            <div class="select-wrap">
+              <select id="model" name="model">
+                <option value="3 Series">3 Series Sedan</option>
+                <option value="M4 Competition" selected>M4 Competition</option>
+                <option value="M8 Competition">M8 Competition</option>
+                <option value="Undecided">I haven't decided</option>
+              </select>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+            </div>
+          </div>
+          <div class="field">
+            <label for="location">Preferred atelier</label>
+            <div class="select-wrap">
+              <select id="location" name="location">
+                <option>Munich</option>
+                <option>Cape Town</option>
+                <option>Kyoto</option>
+                <option>Arrange a call</option>
+              </select>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="date">Preferred date <span class="field__optional">(optional)</span></label>
+          <input id="date" name="date" type="date">
+        </div>
+
+        <div class="field">
+          <label for="message">Anything we should know? <span class="field__optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="A colour you have in mind, a road you want to drive, a question."></textarea>
+        </div>
+
+        <div class="field field--check">
+          <input id="consent" name="consent" type="checkbox" required>
+          <label for="consent">I agree to be contacted about this enquiry. <span aria-hidden="true">*</span></label>
+          <p class="field__error" id="consentError" aria-live="polite"></p>
+        </div>
+
+        <button class="btn btn--light btn--submit" type="submit">
+          <span>Request a viewing</span>
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </button>
+        <p class="form__note">Concept experience — this form does not transmit data.</p>
+      </form>
+
+      <div class="form-success" id="formSuccess" hidden>
+        <span class="form-success__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none"/><path d="m9 16 5 5 9-10" fill="none"/></svg>
+        </span>
+        <p class="eyebrow">Request received</p>
+        <h3>Thank you, <span data-success-name>Alexandra</span>.</h3>
+        <p>Your request is with the atelier. We will reply within two working days to arrange your viewing.</p>
+        <p class="form-success__ref">Reference <span data-success-ref>BLM-2026-0000</span></p>
+        <button class="link-arrow" type="button" id="formReset">Make another enquiry
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <p class="footer__word">Bloom<span>.</span></p>
+      <p class="footer__tag">See you in <em>spring.</em></p>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col">
+        <p class="eyebrow">Chapters</p>
+        <a href="#drive">The Drive</a>
+        <a href="#hanami">Hanami</a>
+        <a href="#object">The Object</a>
+        <a href="#specification">Specification</a>
+      </div>
+      <div class="footer__col">
+        <p class="eyebrow">The cars</p>
+        <a href="#specification">3 Series Sedan</a>
+        <a href="#specification">M4 Competition</a>
+        <a href="#specification">M8 Competition</a>
+        <a href="#atelier">BMW Individual</a>
+      </div>
+      <div class="footer__col">
+        <p class="eyebrow">Ateliers</p>
+        <span>Munich</span>
+        <span>Cape Town</span>
+        <span>Kyoto</span>
+        <a href="mailto:atelier@bloom.example">atelier@bloom.example</a>
+      </div>
+      <div class="footer__col">
+        <p class="eyebrow">Follow</p>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Bloom — an independent concept film. BMW, the BMW roundel and M are trademarks of BMW AG. This site is not affiliated with or endorsed by BMW AG. Vehicle imagery is used for demonstration purposes.</p>
+      <button class="footer__top-link" type="button" id="backToTop">Back to top <span aria-hidden="true">↑</span></button>
+    </div>
+  </div>
+</footer>
+
+<noscript>
+  <style>
+    html.is-loading { overflow: auto !important; }
+    html { scroll-behavior: auto; }
+    .loader, .cursor, .rail, .scroll-progress, .seq-status, .hero__petals { display: none !important; }
+    .site-header {
+      background: rgba(10, 10, 11, 0.92) !important;
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(242, 237, 228, 0.1) !important;
+    }
+    .menu-toggle { display: none !important; }
+    [data-reveal], .line__in, .hero__title .char-inner { opacity: 1 !important; visibility: visible !important; transform: none !important; }
+    .marquee__track { animation: none; transform: none; }
+    .scroll-cue__dot { animation: none; }
+
+    .chapter__stage, .hanami__sticky { height: auto !important; min-height: 0 !important; }
+    .chapter__canvas, .hanami__canvas, .hanami__kanji { display: none !important; }
+    .chapter__top, .hanami__top { position: static !important; padding: 6.5rem var(--gutter) 1rem !important; }
+    .drive-captions, .hanami__overlays { position: static !important; display: grid !important; gap: 3rem !important; padding: 2rem var(--gutter) 4rem !important; }
+    .caption, .hblock, .note, .hanami__model {
+      position: static !important;
+      max-width: 46rem !important;
+      margin-bottom: 1.5rem;
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: none !important;
+    }
+    .caption--right, .caption--center { left: auto !important; right: auto !important; text-align: left !important; }
+    .caption--center .caption__copy { margin-inline: 0 !important; }
+    .chapter__bottom, .hanami__bottom { position: static !important; margin: 0 var(--gutter) !important; }
+    .chapter__rail-fill { transform: scaleX(1) !important; }
+
+    .hanami { height: auto !important; }
+    .chapter--object .object__layout {
+      position: static !important;
+      display: grid !important;
+      grid-template-columns: 1fr !important;
+      gap: 2rem !important;
+      padding: 2rem var(--gutter) 3rem !important;
+    }
+    .object__copy { width: 100% !important; }
+    .object__intro { display: block !important; }
+    .object__notes { min-height: 0 !important; }
+    .object__controls { width: 100% !important; align-self: start !important; }
+    .angles { flex-direction: row !important; flex-wrap: wrap !important; gap: 0.35rem !important; }
+    .angles button { padding: 0.45rem 0.7rem !important; border: 1px solid rgba(242, 237, 228, 0.18) !important; border-radius: 999px !important; }
+    .paint { border-top: 0; padding-top: 0; }
+  </style>
+</noscript>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

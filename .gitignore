@@ -1,0 +1,17 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs and local env files
+*.log
+.env
+.env.*
+*.local
+
+# Dependencies (not used by this static site, but ignored if added later)
+node_modules/
+bower_components/
