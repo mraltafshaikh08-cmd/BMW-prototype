@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom — responsive harness</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1b1b1e; }
+  .row { display: flex; gap: 18px; padding: 18px; align-items: flex-start; flex-wrap: wrap; }
+  .device { background: #000; border-radius: 18px; padding: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+  .device p { margin: 0 0 8px; color: #8b8378; font: 11px/1.4 monospace; letter-spacing: .1em; text-transform: uppercase; }
+  iframe { display: block; width: 375px; height: 812px; border: 0; border-radius: 10px; background: #0a0a0b; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="device">
+      <p>Mobile — 375 × 812</p>
+      <iframe id="mobile" src="../index.html" title="Bloom on mobile"></iframe>
+    </div>
+    <div class="device">
+      <p>No JavaScript — 375 × 812</p>
+      <iframe id="nojs" src="../index.html" sandbox="allow-same-origin" title="Bloom without JavaScript"></iframe>
+    </div>
+  </div>
+</body>
+</html>
